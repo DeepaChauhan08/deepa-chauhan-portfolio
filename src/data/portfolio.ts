@@ -1,107 +1,132 @@
+
 /**
- * Every fact on this site comes from Sushmita_Dasari_Resume.pdf.
- * Edit here and the whole site follows. Don't add anything the resume doesn't support.
+ * Portfolio content for Deepa Chauhan.
+ * Edit the details here to update the website.
  */
 
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  name: 'Sushmita Dasari',
-  first: 'Sushmita',
-  email: 'sushmitadasari17@gmail.com',
-  location: 'Surampalem, Andhra Pradesh',
+  fullName: 'Deepa Chauhan',
+  name: 'Deepa Chauhan',
+  first: 'Deepa',
+  email: 'chauhandeepa179@gmail.com',
+  phone: '7318645140',
+  location: 'Kolkata, West Bengal, India',
   timezone: 'Asia/Kolkata',
   links: {
-    linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
-    github: 'https://github.com/Sushmitadasari',
+    linkedin: 'https://www.linkedin.com/in/deepa-chauhan-a7509a2aa/',
+    github: 'https://github.com/DeepaChauhan08',
   },
-  resume: '/assets/Sushmita_Dasari_Resume.pdf',
+  resume: '/assets/Deepa_Chauhan_Resume.pdf',
   portrait: {
-    src: '/assets/portrait-720.webp',
-    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
-    width: 1100,
-    height: 1034,
-    alt: 'Portrait of Sushmita Dasari',
+    src: '/assets/deepa.png',
+    srcSet: '/assets/deepa.png 720w',
+    width: 720,
+    height: 720,
+    alt: 'Portrait of Deepa Chauhan',
   },
-  /** Rotating hero designations — each one is backed by the resume. */
-  roles: ['Full-Stack Developer', 'AI & ML Engineer in the making', 'Java Developer', 'Problem Solver'],
-  availability: 'Open to opportunities',
-  interests: ['System Design', 'Cloud Computing (AWS)', 'Machine Learning'],
+  roles: [
+    'AI & ML Enthusiast',
+    'Data Analytics Enthusiast',
+    'Python Developer',
+    'Problem Solver',
+  ],
+  availability: 'Open to internship opportunities',
+  interests: ['Artificial Intelligence', 'Machine Learning', 'Data Analytics'],
 };
 
 export const stats = [
-  { value: 9.1, decimals: 2, suffix: '', label: 'CGPA, B.Tech AI & ML' },
-  { value: 850, decimals: 0, suffix: '+', label: 'DSA problems solved' },
-  { value: 16, decimals: 0, suffix: '', label: 'Industry certifications' },
-  { value: 1, decimals: 0, suffix: ' yr', label: 'Full-stack training' },
+  { value: 8.93, decimals: 2, suffix: '', label: 'SGPA, B.Tech CSE AI & ML' },
+  { value: 3, decimals: 0, suffix: '', label: 'Academic and personal projects' },
+  { value: 3, decimals: 0, suffix: '', label: 'Certifications and workshops' },
+  { value: 2028, decimals: 0, suffix: '', label: 'Graduation year' },
 ];
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'B.Tech, Artificial Intelligence & Machine Learning',
-    period: 'Oct 2023 — Present',
-    score: 'CGPA 9.10',
+    school: 'Brainware University',
+    place: 'Barasat, West Bengal',
+    degree: 'B.Tech, Computer Science & Engineering (AI & ML)',
+    period: '2024 — 2028',
+    score: 'SGPA 8.93',
   },
   {
-    school: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
-    degree: 'BIEAP, MPC',
-    period: 'Jun 2021 — May 2023',
-    score: '925 / 1000',
+    school: 'CBSE — Class XII',
+    place: 'Raniganj',
+    degree: 'Higher Secondary Education — PCM',
+    period: '2021 — 2023',
+    score: '64%',
+  },
+  {
+    school: 'ICSE — Class X',
+    place: 'Durgapur',
+    degree: 'Secondary Education',
+    period: '2021',
+    score: '82.6%',
   },
 ];
 
-export type SkillCategory = { id: string; index: string; title: string; blurb: string; skills: string[] };
+export type SkillCategory = {
+  id: string;
+  index: string;
+  title: string;
+  blurb: string;
+  skills: string[];
+};
 
 export const skillCategories: SkillCategory[] = [
   {
     id: 'languages',
     index: '01',
-    title: 'Languages',
-    blurb: 'Java is home base. Python for AI work, C and C++ for the fundamentals.',
-    skills: ['Java', 'Python', 'C', 'C++', 'JavaScript', 'SQL'],
+    title: 'Programming Languages',
+    blurb: 'Programming fundamentals and problem-solving with Python and C.',
+    skills: ['Python', 'C'],
   },
   {
-    id: 'frontend',
+    id: 'data',
     index: '02',
-    title: 'Frontend',
-    blurb: 'Responsive interfaces built with React and the core web platform.',
-    skills: ['React', 'JavaScript', 'HTML', 'CSS'],
-  },
-  {
-    id: 'backend',
-    index: '03',
-    title: 'Backend',
-    blurb: 'Service-oriented Node.js backends with secure, well-shaped APIs.',
-    skills: ['Node.js', 'Express.js', 'REST APIs', 'Microservices', 'JWT Auth', 'RBAC'],
+    title: 'Data Analytics',
+    blurb: 'Working with data, analysis libraries and visualisation tools.',
+    skills: ['NumPy', 'Pandas', 'Matplotlib', 'Excel'],
   },
   {
     id: 'databases',
-    index: '04',
-    title: 'Databases',
-    blurb: 'Relational and document stores, designed with indexing and normalization in mind.',
-    skills: ['PostgreSQL', 'MongoDB', 'MySQL', 'Indexing', 'Normalization'],
+    index: '03',
+    title: 'Databases & Querying',
+    blurb: 'Relational databases and SQL for storing and working with data.',
+    skills: ['SQL', 'MySQL', 'PostgreSQL'],
   },
   {
-    id: 'ai',
+    id: 'web',
+    index: '04',
+    title: 'Web Development',
+    blurb: 'Building web interfaces with modern frontend technologies.',
+    skills: ['HTML', 'CSS', 'JavaScript', 'React'],
+  },
+  {
+    id: 'core',
     index: '05',
-    title: 'AI & Machine Learning',
-    blurb: 'An AIML degree, put to work on LLM-powered document intelligence.',
-    skills: ['Machine Learning', 'Deep Learning', 'NLP', 'LLMs', 'Python'],
+    title: 'Computer Science',
+    blurb: 'Core concepts that support software development and engineering.',
+    skills: ['DSA', 'OOP', 'DBMS'],
   },
   {
     id: 'tools',
     index: '06',
-    title: 'Tools & Cloud',
-    blurb: 'Containerised, versioned and ready to deploy.',
-    skills: ['Docker', 'Docker Compose', 'Git', 'GitHub', 'Postman', 'AWS', 'Azure'],
+    title: 'Tools & Platforms',
+    blurb: 'Development environments, notebooks and version control.',
+    skills: ['Jupyter Notebook', 'Google Colab', 'VS Code', 'Git', 'GitHub'],
   },
 ];
 
-export const fundamentals = ['DSA', 'Operating Systems', 'Computer Networks', 'DBMS', 'OOP', 'Collections', 'Multithreading'];
+export const fundamentals = [
+  'Data Structures & Algorithms',
+  'Object-Oriented Programming',
+  'Database Management Systems',
+  'Problem Solving',
+];
 
 export type Metric = { value: string; label: string };
+
 export type Project = {
   id: string;
   index: string;
@@ -120,164 +145,163 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: 'policyguard-ai',
+    id: 'secure-document-management',
     index: '01',
-    title: 'PolicyGuard AI',
+    title: 'Secure Digital Document Management System',
     year: '2026',
-    kind: 'AI · NLP · LLM',
+    kind: 'Full-Stack · Security · Document Management',
     summary:
-      'An AI-powered policy analysis platform that reads dense policy documents and answers questions about them — on the web, in a browser extension, on mobile and on desktop.',
-    stack: ['Python', 'NLP', 'LLM', 'REST API'],
+      'A team project focused on securely storing, managing and searching legal and investigation documents with controlled access for different users.',
+    stack: ['React', 'Django', 'PostgreSQL', 'AES-256', 'JWT'],
     contribution: [
-      'Built an AI-powered policy analysis platform across web, browser extension, mobile, and desktop applications, processing 500+ policy documents with 92% accuracy and reducing manual review time by 60% across 8 policy categories.',
-      'Engineered LLM-based Q&A, key-information extraction, and REST API integration for 10+ document types, enabling real-time policy insights and reducing decision turnaround time by 45%.',
+      'Worked on a secure digital document management solution for legal and investigation documents.',
+      'The system includes role-based access, document encryption, document tracking and audit logging.',
     ],
-    features: ['LLM-based Q&A', 'Key-information extraction', '10+ document types', 'Four client platforms'],
-    metrics: [
-      { value: '500+', label: 'Policy documents processed' },
-      { value: '92%', label: 'Accuracy' },
-      { value: '60%', label: 'Less manual review time' },
-      { value: '45%', label: 'Faster decisions' },
+    features: [
+      'Role-based access control',
+      'Secure document storage',
+      'Document search and management',
+      'Audit logging',
     ],
-    // Repo on the resume (github.com/Sushmitadasari/PolicyGuard-AI) is private for now — add `github` once public.
+    metrics: [],
     motif: 'scan',
   },
   {
-    id: 'payment-gateway',
+    id: 'ai-chatbot',
     index: '02',
-    title: 'Payment Gateway System',
+    title: 'AI Chatbot',
     year: '2026',
-    kind: 'Full-Stack · Fintech · Microservices',
+    kind: 'Artificial Intelligence · Python · LLM',
     summary:
-      'A full-stack UPI and card payment gateway built around a strict payment state machine, packaged as Dockerized microservices.',
-    stack: ['Node.js', 'Express', 'PostgreSQL', 'React', 'Docker'],
+      'A Python-based chatbot using the LLaMA model to understand conversational context and generate relevant responses.',
+    stack: ['Python', 'LLaMA'],
     contribution: [
-      'Built a full-stack UPI & card payment gateway processing 1,000+ transactions at 99.8% uptime with a strict payment state machine (processing → success / failed).',
-      'Dockerized the microservice architecture, cutting deployment setup by 70%; backend optimizations reduced API response time by 40% and tripled throughput under load.',
+      'Developed a chatbot using Python and the LLaMA model.',
+      'Worked on conversational context handling and response generation.',
     ],
-    features: ['UPI & card payments', 'Strict state machine', 'Dockerized microservices', 'Load-tuned backend'],
-    metrics: [
-      { value: '1,000+', label: 'Transactions processed' },
-      { value: '99.8%', label: 'Uptime' },
-      { value: '40%', label: 'Faster API responses' },
-      { value: '3×', label: 'Throughput under load' },
+    features: [
+      'Conversational interaction',
+      'Context handling',
+      'AI-generated responses',
     ],
-    github: 'https://github.com/Sushmitadasari/Payment-gateway-system-Project',
+    metrics: [],
     motif: 'flow',
   },
   {
-    id: 'multi-tenant-saas',
+    id: 'handwriting-converter',
     index: '03',
-    title: 'Multi-Tenant SaaS Platform',
+    title: 'Handwriting-to-Digital Text Converter',
     year: '2026',
-    kind: 'SaaS · Security · DevOps',
+    kind: 'Python · OCR · Image Processing',
     summary:
-      'Shared-database multi-tenancy with strict tenant isolation, four levels of role-based access, and a one-command deployment.',
-    stack: ['Node.js', 'React', 'PostgreSQL', 'Docker Compose'],
+      'A project that converts handwritten content from images into editable digital text using image processing and OCR.',
+    stack: ['Python', 'OCR', 'Image Processing'],
     contribution: [
-      'Architected shared-database multi-tenancy for 50+ concurrent tenants with strict tenant_id isolation and 4-level JWT/RBAC, achieving zero unauthorized-access incidents across 200+ users.',
-      'Implemented Docker Compose one-command deployment, reducing environment setup time from 45 minutes to under 2 minutes.',
+      'Worked on converting handwritten text images into digital text.',
+      'Used image processing and text recognition to make handwritten content editable.',
     ],
-    features: ['tenant_id isolation', '4-level JWT / RBAC', 'One-command deploy', '50+ concurrent tenants'],
-    metrics: [
-      { value: '50+', label: 'Concurrent tenants' },
-      { value: '200+', label: 'Users' },
-      { value: '0', label: 'Unauthorized-access incidents' },
-      { value: '<2 min', label: 'Setup, down from 45' },
+    features: [
+      'Handwriting image input',
+      'Image processing',
+      'Text recognition',
+      'Editable digital output',
     ],
-    github: 'https://github.com/Sushmitadasari/Multi-Tenant-SaaS-Platform',
+    metrics: [],
     motif: 'tenants',
   },
 ];
 
-export type TimelineItem = { period: string; title: string; org: string; place?: string; kind: string; points: string[] };
+export type TimelineItem = {
+  period: string;
+  title: string;
+  org: string;
+  place?: string;
+  kind: string;
+  points: string[];
+};
 
 export const timeline: TimelineItem[] = [
   {
-    period: 'May 2025 — Jun 2026',
-    title: 'Full-Stack Development Trainee',
-    org: 'Technical Hub Pvt Ltd',
-    place: 'Surampalem, AP',
-    kind: 'Work',
+    period: '2024 — 2028',
+    title: 'B.Tech, Computer Science & Engineering (AI & ML)',
+    org: 'Brainware University',
+    place: 'Barasat, West Bengal',
+    kind: 'Education',
     points: [
-      'Completed one year of intensive Full-Stack Development training covering frontend, backend, database integration, and deployment workflows.',
-      'Developed responsive, functional web applications — user interfaces, server-side logic, and database connectivity.',
-      'Deployed and managed web applications with version control, debugging, and end-to-end development practices.',
+      'Pursuing undergraduate studies in Computer Science and Engineering with a specialisation in Artificial Intelligence and Machine Learning.',
+      'Current SGPA: 8.93.',
+      'Interested in AI, Machine Learning and Data Analytics.',
     ],
   },
   {
-    period: 'Oct 2023 — Present',
-    title: 'B.Tech, Artificial Intelligence & Machine Learning',
-    org: 'Aditya Engineering College',
-    place: 'Surampalem',
+    period: '2021 — 2023',
+    title: 'Higher Secondary Education — PCM',
+    org: 'CBSE',
+    place: 'Raniganj',
     kind: 'Education',
-    points: ['CGPA 9.10.', 'AIML Branch Topper with a 9.24 SGPA for the semester.'],
+    points: ['Completed Class XII with 64%.'],
   },
   {
-    period: 'Jun 2021 — May 2023',
-    title: 'Intermediate, MPC',
-    org: 'Sri Chaitanya Junior College',
-    place: 'Kakinada',
+    period: '2021',
+    title: 'Secondary Education',
+    org: 'ICSE',
+    place: 'Durgapur',
     kind: 'Education',
-    points: ['BIEAP — scored 925 / 1000.'],
+    points: ['Completed Class X with 82.6%.'],
   },
 ];
 
-export type Recognition = { title: string; org: string; detail: string; kind: string; link?: string };
+export type Recognition = {
+  title: string;
+  org: string;
+  detail: string;
+  kind: string;
+  link?: string;
+};
 
 export const recognitions: Recognition[] = [
   {
-    title: 'Tech Fellow',
-    org: 'AlgoUniversity',
-    kind: 'Fellowship',
-    detail: 'Selected through competitive national selection — advanced DSA, algorithm optimization, and competitive coding.',
-  },
-  {
-    title: 'Semi-Finalist',
-    org: 'Flipkart GRiD 7.0',
+    title: 'Campus-Level Coding Assessment Participant',
+    org: 'IBM National Hackathon 2026',
     kind: 'Hackathon',
-    detail: 'Competed among top national engineering talent.',
-    link: 'https://drive.google.com/file/d/16pXA2hssyJqlYMr27wfi6U4bjKDLvh9f/view?usp=drive_link',
+    detail: 'Participated in the campus-level online coding assessment.',
   },
   {
-    title: 'AIML Branch Topper',
-    org: 'Aditya Engineering College',
-    kind: 'Academic',
-    detail: '9.24 SGPA for the semester.',
-  },
-  {
-    title: '850+ problems solved',
-    org: 'LeetCode · GFG · CodeChef',
-    kind: 'Competitive coding',
-    detail: 'LeetCode 350+ (peak rating 1442) · GFG 300+ (rating 1436) · CodeChef 200+.',
-  },
-  {
-    title: '5-star badges',
-    org: 'HackerRank',
-    kind: 'Competitive coding',
-    detail: 'Five stars in C, Python, Java, and SQL.',
+    title: 'Participant',
+    org: 'Tech Fest 2K26',
+    kind: 'Technical Event',
+    detail: 'Participated in the technical fest held on 11–12 March 2026.',
   },
 ];
 
-export type Certification = { issuer: string; name: string; link: string };
+export type Certification = {
+  issuer: string;
+  name: string;
+  link: string;
+};
 
 export const certifications: Certification[] = [
-  { issuer: 'AWS', name: 'AWS Certified AI Practitioner', link: 'https://drive.google.com/file/d/1h8e5p0a9T6f5gBaOP2ROfwWHZfkkspGn/view?usp=drive_link' },
-  { issuer: 'AWS', name: 'AWS Academy Graduate — Cloud Foundations', link: 'https://www.credly.com/badges/2d4810f9-3dbe-444d-99b9-61312ea5e7df/public_url' },
-  { issuer: 'MongoDB', name: 'MongoDB Certified Associate Developer', link: 'https://www.credly.com/badges/fd3362bd-743a-4c4d-a68e-b1fdc5d46811/public_url' },
-  { issuer: 'GitHub', name: 'GitHub Foundations', link: 'https://drive.google.com/file/d/1o0fkCAMRWTg1oMwxlqu6t6wnOpBv66Vq/view?usp=sharing' },
-  { issuer: 'Oracle', name: 'Java Certified Foundations Associate', link: 'https://drive.google.com/file/d/1g-yyceHtLg_k2RWiOIJqH0MMcGlaH90P/view?usp=sharing' },
-  { issuer: 'Oracle', name: 'Oracle Certified Foundations Associate — Database', link: 'https://drive.google.com/file/d/10-DzabbcH2vHrI6bAohoT8czKRZMa2kV/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Database Management System', link: 'https://drive.google.com/file/d/1MqkJHchXeaGD4S8mzPmEGxEYddAsxAjN/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Fundamentals of Artificial Intelligence', link: 'https://drive.google.com/file/d/1GqyUQ-lrE-bHaN457t6fIdssgGG4HMXf/view?usp=drive_link' },
-  { issuer: 'NPTEL', name: 'Deep Learning', link: 'https://drive.google.com/file/d/1PWSRP5SQDPzkoTCF3A24eIJoSpTwgsff/view?usp=sharing' },
-  { issuer: 'Pearson', name: 'IT Specialist — HTML and CSS', link: 'https://www.credly.com/badges/e4a55298-e396-41d8-a032-283aafe9fab7/public_url' },
-  { issuer: 'Cisco', name: 'HTML Essentials', link: 'https://www.credly.com/badges/eb27ca95-3b2a-4948-bef9-0385d1d49055/public_url' },
-  { issuer: 'Cisco', name: 'CSS Essentials', link: 'https://www.credly.com/badges/3b37497f-6a61-4889-af3c-ed337a460a0b/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 1', link: 'https://www.credly.com/badges/9cdd4d55-6ecc-463f-b254-811ccdd0539c/public_url' },
-  { issuer: 'Cisco', name: 'JavaScript Essentials 2', link: 'https://www.credly.com/badges/0e1b036e-4318-4c8e-b750-2aca77314442/public_url' },
-  { issuer: 'Cisco', name: 'Python Essentials 1', link: 'https://www.credly.com/badges/0e21e3eb-d8ef-4770-95d7-dcbd6f8696b1/public_url' },
-  { issuer: 'Udemy', name: 'Microsoft Azure Hands-On (AZ-900, AZ-104, AZ-305)', link: 'https://drive.google.com/file/d/1KrXClhY0nJ3Acxs7DioNf4Q1rpaMvgPT/view?usp=sharing' },
+  {
+    issuer: 'Google Cloud',
+    name: 'Introduction to Generative AI Studio',
+    link: '',
+  },
+  {
+    issuer: 'Deloitte Australia',
+    name: 'Technology Job Simulation',
+    link: '',
+  },
+  {
+    issuer: 'Brainware University',
+    name: 'Gemini Product Trial and Creative AI Workshop',
+    link: '',
+  },
+];
+
+export const languages = [
+  'Hindi — Native',
+  'English — Professional Working Proficiency',
+  'Bengali — Conversational',
 ];
 
 export const navItems = [
@@ -285,14 +309,23 @@ export const navItems = [
   { id: 'about', label: 'About' },
   { id: 'expertise', label: 'Expertise' },
   { id: 'projects', label: 'Projects' },
-  { id: 'experience', label: 'Experience' },
+  { id: 'experience', label: 'Journey' },
   { id: 'contact', label: 'Contact' },
 ];
 
 /** Which projects use a given skill — used by the Expertise section. */
 export function projectsUsing(skill: string): string[] {
   const s = skill.toLowerCase().replace(/\.js$/, '');
+
   return projects
-    .filter((p) => p.stack.some((t) => t.toLowerCase().replace(/\.js$/, '') === s || (s === 'llms' && t === 'LLM') || (s === 'rest apis' && t === 'REST API') || (s === 'docker' && t.startsWith('Docker'))))
+    .filter((p) =>
+      p.stack.some(
+        (t) =>
+          t.toLowerCase().replace(/\.js$/, '') === s ||
+          (s === 'llms' && t === 'LLaMA') ||
+          (s === 'rest apis' && t === 'REST API') ||
+          (s === 'docker' && t.startsWith('Docker')),
+      ),
+    )
     .map((p) => p.title);
 }

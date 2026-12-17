@@ -1,3 +1,4 @@
+
 import { useEffect, useRef, useState } from 'react';
 import { useInView, useReducedMotion } from 'framer-motion';
 import { stats } from '../data/portfolio';
@@ -6,15 +7,18 @@ import SectionLabel from './ui/SectionLabel';
 import Reveal from './ui/Reveal';
 
 const STATEMENT =
-  'I study Artificial Intelligence & Machine Learning and build full-stack products — LLM-driven document intelligence, payment rails with strict state machines, and SaaS platforms that keep every tenant in its own lane.';
+  'I am pursuing Computer Science and Engineering with a specialisation in Artificial Intelligence & Machine Learning. I explore data analytics, build practical technology projects, and enjoy turning ideas into intelligent solutions.';
 
-/** Oversized statement whose words light up as you scroll past — like a lamp warming up. */
+/** Oversized statement whose words light up as you scroll past. */
 function ScrubStatement() {
   const ref = useRef<HTMLParagraphElement>(null);
   const reduce = useReducedMotion();
+
   useEffect(() => {
     if (reduce || !ref.current) return;
+
     const words = ref.current.querySelectorAll('[data-w]');
+
     const ctx = gsap.context(() => {
       gsap.fromTo(
         words,
@@ -23,16 +27,34 @@ function ScrubStatement() {
           opacity: 1,
           stagger: 0.08,
           ease: 'none',
-          scrollTrigger: { trigger: ref.current, start: 'top 80%', end: 'bottom 45%', scrub: true },
+          scrollTrigger: {
+            trigger: ref.current,
+            start: 'top 80%',
+            end: 'bottom 45%',
+            scrub: true,
+          },
         },
       );
     });
+
     return () => ctx.revert();
   }, [reduce]);
+
   return (
-    <p ref={ref} className="text-[clamp(1.9rem,4.6vw,4.4rem)] leading-[1.06] font-medium tracking-[-0.045em]" aria-label={STATEMENT}>
+    <p
+      ref={ref}
+      className="text-[clamp(1.9rem,4.6vw,4.4rem)] leading-[1.06] font-medium tracking-[-0.045em]"
+      aria-label={STATEMENT}
+    >
       {STATEMENT.split(' ').map((w, i) => (
-        <span key={i} data-w aria-hidden="true" className={/LLM|payment|SaaS/.test(w) ? 'font-serif font-normal tracking-[-0.02em] italic' : ''}>
+        <span
+          key={i}
+          data-w
+          aria-hidden="true"
+          className={/Artificial|Intelligence|Machine|Learning|analytics/i.test(w)
+            ? 'font-serif font-normal tracking-[-0.02em] italic'
+            : ''}
+        >
           {w}{' '}
         </span>
       ))}
@@ -40,19 +62,40 @@ function ScrubStatement() {
   );
 }
 
-function Counter({ value, decimals, suffix }: { value: number; decimals: number; suffix: string }) {
+function Counter({
+  value,
+  decimals,
+  suffix,
+}: {
+  value: number;
+  decimals: number;
+  suffix: string;
+}) {
   const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, margin: '0px 0px -10% 0px' });
+  const inView = useInView(ref, {
+    once: true,
+    margin: '0px 0px -10% 0px',
+  });
   const reduce = useReducedMotion();
   const [n, setN] = useState(reduce ? value : 0);
+
   useEffect(() => {
     if (!inView || reduce) return;
+
     const o = { v: 0 };
-    const tw = gsap.to(o, { v: value, duration: 1.8, ease: 'power3.out', onUpdate: () => setN(o.v) });
+
+    const tw = gsap.to(o, {
+      v: value,
+      duration: 1.8,
+      ease: 'power3.out',
+      onUpdate: () => setN(o.v),
+    });
+
     return () => {
       tw.kill();
     };
   }, [inView, value, reduce]);
+
   return (
     <span ref={ref} className="tabular-nums">
       {n.toFixed(decimals)}
@@ -67,9 +110,14 @@ export default function About() {
   }, []);
 
   return (
-    <section id="about" className="relative px-4 py-24 md:px-8 md:py-32" aria-labelledby="about-title">
+    <section
+      id="about"
+      className="relative px-4 py-24 md:px-8 md:py-32"
+      aria-labelledby="about-title"
+    >
       <div className="mb-14 flex items-end justify-between gap-6 md:mb-20">
         <SectionLabel index="01">About</SectionLabel>
+
         <h2 id="about-title" className="sr-only">
           About me
         </h2>
@@ -87,11 +135,13 @@ export default function About() {
             <div className="text-[clamp(2.6rem,5vw,4.5rem)] leading-none font-medium tracking-[-0.05em]">
               <Counter {...s} />
             </div>
-            <div className="mt-4 text-sm text-muted">{s.label}</div>
+
+            <div className="mt-4 text-sm text-muted">
+              {s.label}
+            </div>
           </Reveal>
         ))}
       </div>
-
     </section>
   );
 }
